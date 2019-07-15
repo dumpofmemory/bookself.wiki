@@ -1,0 +1,1 @@
+issues encountered during development and not only
