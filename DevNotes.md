@@ -9,6 +9,8 @@ issues encountered during development and not only
 
 cleaned the cache and it worked:
 `rm -rf ./node_modules`
+
 `npm cache clean --force`
+
 `npm i`
 
